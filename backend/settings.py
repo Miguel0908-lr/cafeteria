@@ -5,9 +5,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY
 SECRET_KEY = 'django-insecure-&bpe%)flyiuc7@1ep7uxl5+057s*-cb825+j69v4yibdxo5p_d'
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ["*"]
 
 
 # APPLICATIONS
@@ -18,12 +18,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-
-    # terceros
     'rest_framework',
     'corsheaders',
-
-    # app cafeteria
     'cafeteria',
 ]
 
@@ -99,6 +95,8 @@ USE_TZ = True
 
 # STATIC
 STATIC_URL = 'static/'
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 
 # DEFAULT PK
